@@ -41,13 +41,18 @@ namespace WpfApp1
 
 			double desvio_padrao = Math.Sqrt(varianca_amostral);
 
-			resultados.Content =
-				"Quantidade de elementos: " + n.ToString() +
-				"\nValor Mínimo: " + min.ToString("0.00") +
-				"\nValor Máximo: " + max.ToString("0.00") +
-				"\nMédia Aritmética: " + media.ToString("0.00") +
-				"\nVariância Amostral: " + varianca_amostral.ToString("0.00") +
-				"\nDesvio Padrão Amostral: " + desvio_padrao.ToString("0.00");
+			resultados1.Content =
+				"Quantidade de elementos: " + n.ToString();
+			resultados2.Content =
+				"Valor Mínimo: " + min.ToString("0.00");
+			resultados3.Content =
+				"Valor Máximo: " + max.ToString("0.00");
+			resultados4.Content =
+				"Média Aritmética: " + media.ToString("0.00");
+			resultados5.Content =
+				"Variância Amostral: " + varianca_amostral.ToString("0.00");
+			resultados6.Content =
+				"Desvio Padrão Amostral: " + desvio_padrao.ToString("0.00");
 		}
 	}
-}
+} 

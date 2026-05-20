@@ -11,18 +11,23 @@
 			<ColumnDefinition Width="131*"/>
 			<ColumnDefinition Width="269*"/>
 		</Grid.ColumnDefinitions>
-		<TextBox x:Name="input" HorizontalAlignment="Left" Margin="33,23,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="167" AcceptsReturn="True" Height="91"/>
-		<Label x:Name="resultados" Content="Label" HorizontalAlignment="Left" Margin="53,139,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.5,0.5" Height="162" Width="212" Grid.Column="1">
+		<TextBox x:Name="input" HorizontalAlignment="Left" Margin="33,23,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="190" AcceptsReturn="True" Height="100"/>
+		<Label x:Name="resultados1" Content="Quantidade de elementos:" HorizontalAlignment="Left" Margin="289,14,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.5,0.5" Height="33" Width="240" Grid.Column="1">
 			<Label.RenderTransform>
 				<TransformGroup>
 					<ScaleTransform/>
 					<SkewTransform/>
-					<RotateTransform Angle="0.878"/>
+					<RotateTransform Angle="0.014"/>
 					<TranslateTransform/>
 				</TransformGroup>
 			</Label.RenderTransform>
 		</Label>
-		<Button Content="Calcular&#xD;&#xA;Estatísticas" HorizontalAlignment="Left" Margin="60,128,0,0" VerticalAlignment="Top" Height="47" Width="114" Click="Button_Click"/>
+		<Button Content="Calcular&#xD;&#xA;Estatísticas" HorizontalAlignment="Center" Margin="0,152,0,0" VerticalAlignment="Top" Height="48" Width="140" Click="Button_Click"/>
+		<Label x:Name="resultados2" Grid.Column="1" Content="Valor Mínimo:" HorizontalAlignment="Left" Margin="292,56,0,0" VerticalAlignment="Top" Width="226" Height="25"/>
+		<Label x:Name="resultados3" Grid.Column="1" Content="Valor Máximo:" HorizontalAlignment="Left" Margin="292,96,0,0" VerticalAlignment="Top" Width="198" Height="27"/>
+		<Label x:Name="resultados4" Grid.Column="1" Content="Média Aritmética:" HorizontalAlignment="Left" Margin="292,139,0,0" VerticalAlignment="Top" Width="198" Height="27"/>
+		<Label x:Name="resultados5" Grid.Column="1" Content="Variância Amostral:" HorizontalAlignment="Left" Margin="292,171,0,0" VerticalAlignment="Top" Width="198" Height="28"/>
+		<Label x:Name="resultados6" Grid.Column="1" Content="Desvio Padrão Amostral:" HorizontalAlignment="Left" Margin="292,217,0,0" VerticalAlignment="Top" Width="198"/>
 
 	</Grid>
 </Window>
